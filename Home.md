@@ -1,1 +1,1 @@
-###### Knowledge can only be obtained by study
+### Knowledge can only be obtained by study
