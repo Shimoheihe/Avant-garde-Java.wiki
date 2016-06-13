@@ -1,3 +1,6 @@
 ### Knowledge can only be obtained by study  
 ---
-###構成
+######Failure is simply the opportunity to begin again, this time more intelligently.   
+######There is no disgrace in honest failure; there is disgrace in fearing to fail.  
+
+
