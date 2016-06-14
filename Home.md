@@ -5,5 +5,5 @@
 ###構成  
 ・[1.What is Java?](https://github.com/Shimoheihe/Self-awareness-Java/wiki/1.What-is-Java%3F)  
 ・[2.Here is the starting point.](https://github.com/Shimoheihe/Self-awareness-Java/wiki/2.Here-is-the-starting-point.)
-・[]()
+・[](https://github.com/Shimoheihe/Self-awareness-Java/wiki/Others)
 
