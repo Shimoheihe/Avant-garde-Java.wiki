@@ -6,3 +6,9 @@
 
 Japanese localization,EclipseDownload(Mac)  
 [Download,Conventions　プラグイン本体のみ(Not a Pleiades All in One)](http://mergedoc.osdn.jp/)  
+
+
+
+
+
+[*←Home*](https://github.com/Shimoheihe/Self-awareness-Java/wiki)
