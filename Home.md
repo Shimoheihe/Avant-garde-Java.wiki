@@ -3,6 +3,6 @@
 ######There is no disgrace in honest failure; there is disgrace in fearing to fail.  
 ---
 ###構成  
-・Javaとは？ 
+・What is Java?
 
 
