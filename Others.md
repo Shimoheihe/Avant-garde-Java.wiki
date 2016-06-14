@@ -5,4 +5,4 @@
 [EclipseDownload(Mac)](http://www.eclipse.org/downloads/)  
 
 Japanese localization,EclipseDownload(Mac)  
-[Download,Conventions　プラグイン本体のみ(Not Pleiades All in one)](http://mergedoc.osdn.jp/)  
+[Download,Conventions　プラグイン本体のみ(Not a Pleiades All in One)](http://mergedoc.osdn.jp/)  
