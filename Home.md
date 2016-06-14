@@ -3,6 +3,6 @@
 ######There is no disgrace in honest failure; there is disgrace in fearing to fail.  
 ---
 ###構成  
-・[What is Java?](https://github.com/Shimoheihe/Self-awareness-Java.wiki.git)
+・[What is Java?](https://github.com/Shimoheihe/Self-awareness-Java/wiki/What-is-Java%3F)
 
 
