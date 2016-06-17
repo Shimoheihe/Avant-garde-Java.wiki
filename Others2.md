@@ -24,4 +24,8 @@ if文は処理の分岐を行う場合に使います。
 #####まとめ  
 役割を明確にして使い分ければ、読み手にもコードの意図が伝わるので可読性は良くなるはずです。
 しかしどこまでを"演算"にしてどこからが"分岐処理"なのかという線引は作るプログラムの目的だったりプログラマーのセンスだったりも大いに関わってくるため難しい問題だとは思います。皆さんは優秀な方々なので自身の思うセンスで捌いてうまく対処して良いプログラマーになってください。  
-[]()
+
+######prev
+[*3.Arithmetic processing*](https://github.com/Shimoheihe/Avant-garde-Java/wiki/3.Arithmetic-processing)  
+[*4.Conditional branching*](https://github.com/Shimoheihe/Avant-garde-Java/wiki/4.Conditional-branching)  
+[*Home*](https://github.com/Shimoheihe/Avant-garde-Java/wiki)  
