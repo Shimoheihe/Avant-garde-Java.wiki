@@ -11,7 +11,7 @@ Japanese localization,EclipseDownload(Mac)
 1.  
 最新or安定の中のZIPファイルを解凍  
 2.  
-この中にある「plugins」「features」にpleiadesの「plugins」「features」（または片方だけの場合も有その場合はない方は作成)中身をそれぞれ統合する「features」「plugins」の中身を追加する形なので、この二つのフォルダごと上書きしないように注意。  
+Eclipseの中にある「plugins」「features」にpleiadesの「plugins」「features」（または片方だけの場合も有その場合はない方は作成)中身をそれぞれ統合する「features」「plugins」の中身を追加する形なので、この二つのフォルダごと上書きしないように注意。  
 3.  
 入れたらZIPファイルの中にあるreadmeを読んで、Eclipse.iniを編集。  
 4.  
