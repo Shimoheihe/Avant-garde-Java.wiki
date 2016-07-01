@@ -9,5 +9,5 @@
 ・[4.Conditional branching.](https://github.com/Shimoheihe/Avant-garde-Java/wiki/4.Conditional-branching)  
 ・追記中...  
 
-・[Others](https://github.com/Shimoheihe/Self-awareness-Java/wiki/Others)
-
+・[Others](https://github.com/Shimoheihe/Self-awareness-Java/wiki/Others)  
+・[Others2]()
