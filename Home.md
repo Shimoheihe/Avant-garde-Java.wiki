@@ -10,4 +10,4 @@
 ・追記中...  
 
 ・[Others](https://github.com/Shimoheihe/Self-awareness-Java/wiki/Others)  
-・[Others2]()
+・[Others2](https://github.com/Shimoheihe/Avant-garde-Java/wiki/Others2)
