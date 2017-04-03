@@ -1,4 +1,4 @@
-#####Development Environment  
+##### Development Environment  
 ---  
 [EclipseDownload(windows)](http://mergedoc.osdn.jp/)  
 
@@ -6,7 +6,7 @@
 
 Japanese localization,EclipseDownload(Mac)  
 [Download,Conventions　プラグイン本体のみ(Not a Pleiades All in One)](http://mergedoc.osdn.jp/)  
-#####やり方    
+##### やり方    
 ![pura](https://drive.google.com/uc?export=view&id=0B-z_NRjKYfj_QnBqYmRnQmd2Z1k)  
 1.  
 最新or安定の中のZIPファイルを解凍  
