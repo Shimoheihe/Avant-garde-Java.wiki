@@ -18,14 +18,14 @@ if文は処理の分岐を行う場合に使います。
 逆に短く書きたいから三項演算子を使う、というのは本末転倒なわけです。 
 
  
-#####混乱される原因  
+##### 混乱される原因  
 「3項演算子は可読性が悪い」と言われ、嫌われる原因は結局のところif文の代わりに三項演算子を使ってしまっている悪いパターンが蔓延しているからです。3項演算子の中に"処理"を書いてしまうとif文でいいじゃんという話になってしまいます。  
 
-#####まとめ  
+##### まとめ  
 役割を明確にして使い分ければ、読み手にもコードの意図が伝わるので可読性は良くなるはずです。
 しかしどこまでを"演算"にしてどこからが"分岐処理"なのかという線引は作るプログラムの目的だったりプログラマーのセンスだったりも大いに関わってくるため難しい問題だとは思います。皆さんは優秀な方々なので自身の思うセンスで捌いてうまく対処して良いプログラマーになってください。  
 
-######prev
+###### prev
 [*3.Arithmetic processing*](https://github.com/Shimoheihe/Avant-garde-Java/wiki/3.Arithmetic-processing)  
 [*4.Conditional branching*](https://github.com/Shimoheihe/Avant-garde-Java/wiki/4.Conditional-branching)  
 [*Home*](https://github.com/Shimoheihe/Avant-garde-Java/wiki)  
